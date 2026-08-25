@@ -15,265 +15,210 @@
 
   <title>Smit's Portfolio</title>
 </head>
+
 <body>
-  <div class="container">
-    <!-- --------------- HEADER --------------- -->
-    <nav id="header">
-      <div class="nav-logo">
-        <p class="nav-name">Smit Parmar</p>
+  <div class="site">
+    <header class="nav">
+      <div class="nav-inner">
+        <a href="#home" class="brand">SMIT<span>.</span></a>
+        <nav>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="resume-mini" href="/assets/cv/BA DA AND MERN.pdf">Resume <i class="uil uil-arrow-up-right"></i></a>
+        <button class="menu" onclick="document.querySelector('nav').classList.toggle('show')"><i class="uil uil-bars"></i></button>
       </div>
-      <div class="nav-menu" id="myNavMenu">
-        <ul class="nav_menu_list">
-          <li class="nav_list"><a href="#home" class="nav-link active-link">Home</a></li>
-          <li class="nav_list"><a href="#about" class="nav-link">About</a></li>
-          <li class="nav_list"><a href="#projects" class="nav-link">Projects</a></li>
-          <li class="nav_list"><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-      </div>
-      <div class="nav-button">
-        <!-- ✅ Changed to BA/DA focused resume -->
-        <a href="/assets/cv/BA DA AND MERN.pdf">
-          <button class="btn">Download Resume <i class="uil uil-file-alt"></i></button>
-        </a>
-      </div>
-      <div class="nav-menu-btn">
-        <i class="uil uil-bars" onclick="myMenuFunction()"></i>
-      </div>
-    </nav>
+    </header>
 
-    <!-- -------------- MAIN ---------------- -->
-    <main class="wrapper">
-
-      <!-- -------------- FEATURED BOX ---------------- -->
-      <section class="featured-box" id="home">
-        <div class="featured-text">
-          <div class="featured-text-card">
-            <span>Smit Parmar</span>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <div class="availability"><span></span> Open to BA / DA opportunities</div>
+          <p class="eyebrow">BUSINESS · DATA · AUTOMATION</p>
+          <h1>Turning business problems into <em>clear solutions.</em></h1>
+          <p class="hero-desc">
+            I'm <strong>Smit Parmar</strong>, a Business Analyst with a growing Data Analytics and AI Automation toolkit.
+            I work across requirements, process improvement, dashboards and practical workflow automation.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="/assets/cv/BA DA AND MERN.pdf">Download Resume <i class="uil uil-download-alt"></i></a>
+            <a class="btn secondary" href="#projects">Explore My Work <i class="uil uil-arrow-down-right"></i></a>
           </div>
-          <div class="featured-name">
-            <!-- ✅ Update typed.js roles -->
-            <p>I'm <span class="typing"></span></p>
-          </div>
-
-          <div class="featured-text-info">
-            <!-- ✅ Summary rewritten to BA/DA focus -->
-            <p>
-              Detail-oriented <b>Business Analyst</b> & <b>Data Analyst</b> with strong skills in
-              <b>requirement engineering, dashboards, and Agile practices</b>.  
-              Experienced in preparing BRD, FRD, and user stories in Jira/Confluence.  
-              Skilled in <b>Excel, Power BI, Tableau, and SQL</b> for data analysis, with hands-on
-              technical experience in <b>Python and MERN Stack</b>.
-            </p>
-          </div>
-
-          <div class="featured-text-btn">
-            <a href="/assets/cv/BA DA AND MERN.pdf">
-              <button class="btn">Download Resume <i class="uil uil-file-alt"></i></button>
-            </a>
-          </div>
-
-          <!-- ✅ Keep LinkedIn + GitHub, remove Insta (not professional) -->
-          <div class="social_icons">
-            <a href="https://www.linkedin.com/in/smit-parmar-here/" target="_blank">
-              <div class="icon"><i class="uil uil-linkedin-alt"></i></div>
-            </a>
-            <a href="https://github.com/Saintlygaze" target="_blank">
-              <div class="icon"><i class="uil uil-github-alt"></i></div>
-            </a>
-            <a href="mailto:parmarsmit8029@gmail.com">
-              <div class="icon"><i class="uil uil-envelope"></i></div>
-            </a>
+          <div class="social">
+            <a href="https://www.linkedin.com/in/smit-parmar-here/" target="_blank"><i class="uil uil-linkedin-alt"></i><span>LinkedIn</span></a>
+            <a href="https://github.com/Saintlygaze" target="_blank"><i class="uil uil-github"></i><span>GitHub</span></a>
+            <a href="mailto:parmarsmit8029@gmail.com"><i class="uil uil-envelope"></i><span>Email</span></a>
           </div>
         </div>
 
-        <div class="featured-image">
-          <div class="image">
-            <img src="assets/images/newavatar.jpeg" alt="avatar">
+        <div class="hero-visual">
+          <div class="orb orb-one"></div><div class="orb orb-two"></div>
+          <div class="photo-frame">
+            <div class="photo-glow"></div>
+            <img src="assets/images/newavatar.jpeg" alt="Smit Parmar">
+            <div class="photo-label">
+              <div class="pulse"></div>
+              <div><small>Currently building</small><strong>Analytics + AI Automation</strong></div>
+            </div>
+          </div>
+          <div class="floating-card card-top"><i class="uil uil-chart-line"></i><div><b>Data-driven</b><small>Decision making</small></div></div>
+          <div class="floating-card card-bottom"><i class="uil uil-robot"></i><div><b>Automation</b><small>n8n · APIs · AI</small></div></div>
+        </div>
+      </section>
+
+      <section class="strip">
+        <div>REQUIREMENTS</div><i class="uil uil-plus"></i><div>SQL</div><i class="uil uil-plus"></i><div>POWER BI</div><i class="uil uil-plus"></i><div>AGILE</div><i class="uil uil-plus"></i><div>AI AUTOMATION</div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-label">01 / ABOUT</div>
+        <div class="section-title-row">
+          <h2>A BA mindset with<br><span>a data-first edge.</span></h2>
+          <p>I enjoy sitting between business and technology — understanding what people need, structuring the problem, and helping turn it into something measurable and usable.</p>
+        </div>
+        <div class="about-grid">
+          <article class="about-card large">
+            <div class="number">01</div>
+            <h3>Understand the problem</h3>
+            <p>Requirement gathering, stakeholder communication, process mapping and gap analysis — before jumping into a solution.</p>
+          </article>
+          <article class="about-card">
+            <div class="number">02</div>
+            <h3>Make it measurable</h3>
+            <p>Using SQL, Excel and BI tools to turn operational data into useful reporting and business insights.</p>
+          </article>
+          <article class="about-card">
+            <div class="number">03</div>
+            <h3>Automate the repetitive</h3>
+            <p>Exploring n8n, APIs and AI workflows to reduce manual work and make business processes smarter.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills">
+        <div class="section-label">02 / TOOLKIT</div>
+        <div class="section-title-row">
+          <h2>What I bring<br><span>to the table.</span></h2>
+          <p>A focused stack for junior BA, DA, reporting, operations and product-oriented roles.</p>
+        </div>
+        <div class="skill-grid">
+          <div class="skill-block">
+            <div class="skill-head"><i class="uil uil-clipboard-notes"></i><h3>Business Analysis</h3></div>
+            <div class="pills"><span>Requirement Gathering</span><span>BRD / FRD</span><span>User Stories</span><span>Acceptance Criteria</span><span>UAT</span><span>Wireframing</span><span>Jira</span><span>Confluence</span><span>Agile / Scrum</span></div>
+          </div>
+          <div class="skill-block">
+            <div class="skill-head"><i class="uil uil-chart-bar"></i><h3>Data & BI</h3></div>
+            <div class="pills"><span>SQL</span><span>Excel</span><span>Power BI</span><span>Tableau</span><span>Data Cleaning</span><span>KPI Reporting</span><span>Dashboarding</span></div>
+          </div>
+          <div class="skill-block">
+            <div class="skill-head"><i class="uil uil-robot"></i><h3>Automation & Tech</h3></div>
+            <div class="pills"><span>n8n</span><span>OpenAI APIs</span><span>Python Basics</span><span>Git / GitHub</span><span>MySQL</span><span>MERN</span></div>
           </div>
         </div>
       </section>
 
-      <!-- -------------- ABOUT BOX ---------------- -->
-      <section class="section" id="about">
-        <div class="top-header"><h1>About Me</h1></div>
-        <div class="row">
-          <div class="col">
-            <div class="about-info">
-              <h3>My Introduction</h3>
-              <p>
-                🎯 I’m an MSc IT graduate specializing in Business Analysis, with strong analytical and problem-solving skills. I have hands-on experience in requirement gathering, stakeholder communication, process mapping, BRD/FRD documentation, and wireframing. I’m passionate about understanding business needs, identifying gaps, and translating them into clear, actionable solutions through Agile collaboration.
+      <section class="section projects" id="projects">
+        <div class="section-label">03 / SELECTED WORK</div>
+        <div class="section-title-row">
+          <h2>Work that shows<br><span>how I think.</span></h2>
+          <p>Focused on relevant, explainable work instead of filling the portfolio with broken or outdated links.</p>
+        </div>
 
-Leveraging tools like Power BI, Excel, and Tableau, I transform data into meaningful business insights that support decision-making. With working knowledge of SQL, Python, and MERN Stack, I effectively bridge the gap between business objectives and technical implementation.
-
-📊 Core Interests: Business Analysis | Requirements Engineering | Process Improvement | Agile Projects | Data-Driven Decision Making
-🚀 Currently Exploring: Advanced documentation techniques, KPI tracking, and end-to-end BA project execution.
-              </p>
+        <div class="project-list">
+          <article class="project featured">
+            <div class="project-number">01</div>
+            <div class="project-content">
+              <div class="project-meta">BUSINESS ANALYSIS · CASE STUDY</div>
+              <h3>Restaurant Management System</h3>
+              <p>End-to-end BA work covering business requirements, workflows, documentation, user stories and solution structure for a restaurant management platform.</p>
+              <div class="project-tags"><span>BRD / FRD</span><span>Jira</span><span>Confluence</span><span>Wireframes</span><span>Agile</span></div>
             </div>
-          </div>
+            <i class="uil uil-restaurant project-art"></i>
+          </article>
 
-          <!-- ✅ Skills updated -->
-          <div class="col">
-            <div class="skills-box">
-              <div class="skills-header"><h3>Business Analysis</h3></div>
-              <div class="skills-list">
-                <span>BRD / FRD</span>
-                <span>Jira</span>
-                <span>Confluence</span>
-                <span>Agile / Scrum</span>
-                <span>User Stories</span>
-              </div>
+          <article class="project">
+            <div class="project-number">02</div>
+            <div class="project-content">
+              <div class="project-meta">AI · AUTOMATION</div>
+              <h3>AI Business Workflow Automation</h3>
+              <p>Hands-on n8n workflows using APIs and AI models to turn repetitive business tasks into structured automated processes.</p>
+              <div class="project-tags"><span>n8n</span><span>OpenAI API</span><span>Webhooks</span><span>Automation</span></div>
             </div>
+            <i class="uil uil-robot project-art"></i>
+          </article>
 
-            <div class="skills-box">
-              <div class="skills-header"><h3>Data Analytics</h3></div>
-              <div class="skills-list">
-                <span>Excel</span>
-                <span>Power BI</span>
-                <span>Tableau</span>
-                <span>SQL</span>
-                <span>Python</span>
-              </div>
+          <article class="project">
+            <div class="project-number">03</div>
+            <div class="project-content">
+              <div class="project-meta">DATA ANALYTICS · BI</div>
+              <h3>Restaurant Analytics Dashboard</h3>
+              <p>Analytics-focused work exploring operational KPIs, sales patterns and decision-ready reporting with spreadsheet and BI tooling.</p>
+              <div class="project-tags"><span>Power BI</span><span>Excel</span><span>Tableau</span><span>KPI Analysis</span></div>
             </div>
+            <i class="uil uil-chart-growth project-art"></i>
+          </article>
 
-            <div class="skills-box">
-              <div class="skills-header"><h3>Technical</h3></div>
-              <div class="skills-list">
-                <span>Java</span>
-                <span>MERN Stack</span>
-                <span>MySQL</span>
-                <span>MongoDB</span>
-                <span>Git/GitHub</span>
-              </div>
+          <article class="project">
+            <div class="project-number">04</div>
+            <div class="project-content">
+              <div class="project-meta">SOFTWARE · REQUIREMENTS</div>
+              <h3>Housing Society Management System</h3>
+              <p>Software project involving business requirements and technical implementation for managing society operations and records.</p>
+              <div class="project-tags"><span>Requirements</span><span>Java</span><span>MySQL</span><span>System Design</span></div>
             </div>
-          </div>
+            <i class="uil uil-building project-art"></i>
+          </article>
         </div>
       </section>
 
-      <!-- -------------- PROJECT BOX ---------------- -->
-      <section class="section" id="projects">
-        <div class="top-header"><h1>Projects</h1></div>
-
-        <!-- ✅ Replace filler boxes with actual projects -->
-        <div class="project-container">
-          <div class="project-box">
-            <i class="uil uil-analytics"></i>
-            <h3>
-            <a href="https://soulreapershere.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?atlOrigin=eyJpIjoiMDUzMmU0ZDgyZjhjNDQ3NjgzNGE5NzM2Mzk4ZGRkYjciLCJwIjoiaiJ9" target="_blank">
-            Restaurant Management System (BA)
-            </a>
-            </h3>
-            <label>Requirement docs, Jira epics, wireframes</label>
+      <section class="section contact" id="contact">
+        <div class="contact-box">
+          <div>
+            <div class="section-label">04 / CONTACT</div>
+            <h2>Let's build something<br><span>useful.</span></h2>
+            <p>Open to Business Analyst, Data Analyst and related analytical opportunities.</p>
           </div>
-
-          <div class="project-box">
-            <i class="uil uil-book-alt"></i>
-            <h3>
-              <a href="https://soulreapershere.atlassian.net/wiki/x/eYAB" target="_blank">
-                Restaurant Management System (Docs)
-              </a>
-            </h3>
-            <label>BRD, FRD, URD, Wireframes on Confluence</label>
-          </div>
-
-          <div class="project-box">
-  <i class="uil uil-file-alt"></i>
-  <h3>
-    <a href="https://docs.google.com/presentation/d/1I-WJRWPOc_NQYrvHePPPpsG443qiAI90/edit?slide=id.p7#slide=id.p7" target="_blank">
-      Restaurant Management System (PPT)
-    </a>
-  </h3>
-  <label>Project presentation slides</label>
-</div>
-
-
-          <div class="project-box">
-            <i class="uil uil-chart-line"></i>
-            <h3>Restaurant Analytics Dashboard</h3>
-            <label>Excel, Power BI, Tableau insights</label>
-          </div>
-          <div class="project-box">
-            <i class="uil uil-building"></i>
-            <h3>Housing Society Management</h3>
-            <label>Java + MySQL, requirement docs</label>
-          </div>
-          <div class="project-box">
-            <i class="uil uil-code-branch"></i>
-            <h3>MERN Stack Internship</h3>
-            <label>CRUD apps, APIs, React components</label>
-          </div>
-        </div>
-      </section>
-
-      <!-- -------------- CONTACT BOX ---------------- -->
-      <section class="section" id="contact">
-        <div class="top-header">
-          <h1>Get in Touch</h1>
-          <span>Looking for BA/DA opportunities or collaborations? Let’s connect.</span>
-        </div>
-        <div class="row">
-          <div class="col">
-            <div class="contact-info">
-              <h2>Find Me <i class="uil uil-corner-right-down"></i></h2>
-              <p><i class="uil uil-envelope"></i> Email: <a href="mailto:parmarsmit8029@gmail.com">parmarsmit8029@gmail.com</a></p>
-              <p><i class="uil uil-phone"></i> Tel: +91 8849873824</p>
-            </div>
-          </div>
-          <div class="col">
-            <div class="form-button" style="text-align: center; margin-top: 2rem;">
-              <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Let’s Make It Happen ✨</h2>
-              <p style="font-size: 1.1rem; color: #555; max-width: 600px; margin: 0 auto 1.2rem;">
-                Open to <b>Business Analyst</b> and <b>Data Analyst</b> roles.  
-                Reach out for projects, opportunities, or collaborations.
-              </p>
-              <a href="mailto:parmarsmit8029@gmail.com" target="_blank">
-                <button class="btn">Connect With Me 🚀 <i class="uil uil-message"></i></button>
-              </a>
-            </div>
+          <div class="contact-actions">
+            <a class="btn primary" href="mailto:parmarsmit8029@gmail.com">Get in touch <i class="uil uil-arrow-up-right"></i></a>
+            <a class="btn secondary" href="https://www.linkedin.com/in/smit-parmar-here/" target="_blank">LinkedIn <i class="uil uil-linkedin-alt"></i></a>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- --------------- FOOTER --------------- -->
-    <!-- <footer>
-      <div class="top-footer"><p>Smit Parmar</p></div>
-      <div class="middle-footer">
-        <ul class="footer-menu">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </footer>
-  </div> -->
+    <footer><div>© 2026 Smit Parmar</div><div>Business Analysis · Data · Automation</div></footer>
+  </div>
 
-  <!-- ----- TYPING JS Link ----- -->
-  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
-
-  <!-- ----- SCROLL REVEAL JS ----- -->
-  <script src="https://unpkg.com/scrollreveal"></script>
-
-  <!-- ----- MAIN JS ----- -->
-  <script src="assets/js/main.js"></script>
-
-  <!-- ✅ Configure typed.js for BA/DA titles -->
-   <script>
-   var typed = new Typed(".typing", {
-      strings: ["Business Analyst", "Data Analyst"],
-      typeSpeed: 100,
-      backSpeed: 60,
-      loop: true
-   });
-</script>
-
-  <!-- <script>
-    var typed = new Typed(".typedText", {
-      strings: ["Business Analyst", "Data Analyst"],
-      typeSpeed: 80,
-      backSpeed: 50,
-      loop: true
-    });
-  </script> -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+    :root{--bg:#f6f7f9;--white:#fff;--ink:#111318;--muted:#69707d;--line:#e3e6eb;--blue:#315efb;--purple:#7548e8;--dark:#111318}
+    *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+    body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+    a{text-decoration:none;color:inherit}.site{overflow:hidden}.nav{height:76px;position:fixed;top:0;left:0;right:0;z-index:99;background:rgba(246,247,249,.84);backdrop-filter:blur(18px);border-bottom:1px solid rgba(227,230,235,.8)}
+    .nav-inner{width:min(1160px,92%);height:100%;margin:auto;display:flex;align-items:center;justify-content:space-between}.brand{font:700 1.2rem "Space Grotesk";letter-spacing:-.05em}.brand span{color:var(--blue)}
+    nav{display:flex;gap:30px}nav a{font-size:.87rem;font-weight:600;color:#5c6470;transition:.2s}nav a:hover{color:var(--ink)}
+    .resume-mini{font-size:.83rem;font-weight:700;border:1px solid var(--line);background:var(--white);padding:9px 14px;border-radius:10px}.menu{display:none;border:0;background:none;font-size:1.4rem}
+    .hero{width:min(1160px,92%);min-height:850px;margin:auto;padding-top:145px;padding-bottom:90px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:60px}
+    .availability{display:inline-flex;align-items:center;gap:8px;background:#edf2ff;color:#3152cc;border-radius:999px;padding:7px 11px;font-size:.75rem;font-weight:700;margin-bottom:22px}.availability span{width:7px;height:7px;border-radius:50%;background:#23c16b}
+    .eyebrow,.section-label{font-size:.72rem;font-weight:800;letter-spacing:.15em;color:var(--blue)}.eyebrow{margin-bottom:12px}
+    h1,h2,h3{font-family:"Space Grotesk",sans-serif;letter-spacing:-.055em}h1{font-size:clamp(3.2rem,6.5vw,6.1rem);line-height:.97;max-width:780px}h1 em,h2 span{font-style:normal;color:var(--blue)}
+    .hero-desc{font-size:1.08rem;color:var(--muted);max-width:650px;margin:26px 0 30px}.hero-desc strong{color:var(--ink)}
+    .actions,.social,.contact-actions{display:flex;align-items:center;gap:11px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 17px;border-radius:11px;border:1px solid var(--line);font-weight:700;font-size:.86rem;transition:.2s}.primary{background:var(--dark);border-color:var(--dark);color:#fff}.primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px #1113181c}.secondary{background:var(--white)}.secondary:hover{transform:translateY(-2px)}
+    .social{margin-top:25px;gap:17px}.social a{display:flex;align-items:center;gap:6px;color:#737b87;font-size:.8rem;font-weight:600}.social i{font-size:1.15rem}.social a:hover{color:var(--blue)}
+    .hero-visual{height:570px;position:relative;display:flex;align-items:center;justify-content:center}.photo-frame{position:relative;width:min(410px,82%);height:500px;padding:9px;border-radius:32px;background:linear-gradient(145deg,#fff,#dfe5f1);box-shadow:0 35px 90px #18203322;transform:rotate(2deg);z-index:2}.photo-frame img{width:100%;height:100%;object-fit:cover;border-radius:25px}.photo-glow{position:absolute;inset:-35px;background:linear-gradient(135deg,#315efb55,#7548e844);filter:blur(35px);z-index:-1}.photo-label{position:absolute;bottom:20px;left:20px;right:20px;padding:13px 15px;border-radius:15px;background:#111318e9;color:#fff;display:flex;align-items:center;gap:10px;backdrop-filter:blur(10px)}.photo-label small{display:block;color:#aeb5c0;font-size:.7rem}.photo-label strong{font-size:.8rem}.pulse{width:8px;height:8px;border-radius:50%;background:#41d48a;box-shadow:0 0 0 5px #41d48a20}
+    .orb{position:absolute;border-radius:50%;filter:blur(1px)}.orb-one{width:300px;height:300px;background:#315efb18;top:25px;right:10px}.orb-two{width:200px;height:200px;background:#7548e820;bottom:30px;left:20px}
+    .floating-card{position:absolute;z-index:4;background:#fff;border:1px solid var(--line);border-radius:15px;padding:12px 14px;display:flex;align-items:center;gap:10px;box-shadow:0 18px 45px #11131814}.floating-card i{font-size:1.3rem;color:var(--blue)}.floating-card b{display:block;font-size:.76rem}.floating-card small{display:block;color:var(--muted);font-size:.67rem}.card-top{top:100px;left:0}.card-bottom{bottom:90px;right:0}
+    .strip{width:100%;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;justify-content:center;align-items:center;gap:28px;padding:18px;color:#767e8b;font-size:.7rem;font-weight:800;letter-spacing:.12em;background:#fff}.strip i{font-size:.8rem;color:#b1b7c0}
+    .section{width:min(1160px,92%);margin:auto;padding:115px 0}.section-title-row{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:end;margin:12px 0 45px}.section-title-row h2{font-size:clamp(2.5rem,5vw,4.3rem);line-height:1.02}.section-title-row p{color:var(--muted);max-width:520px}
+    .about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:15px}.about-card{padding:30px;background:#fff;border:1px solid var(--line);border-radius:22px;min-height:205px;position:relative}.about-card.large{grid-row:span 2;min-height:425px;background:#111318;color:#fff}.about-card.large p{color:#aeb5c0}.number{font:700 .7rem "Space Grotesk";color:#8e97a5;margin-bottom:70px}.about-card h3{font-size:1.3rem;margin-bottom:8px}.about-card p{color:var(--muted);font-size:.9rem;max-width:550px}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill-block{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}.skill-head{display:flex;align-items:center;gap:11px;margin-bottom:20px}.skill-head i{width:39px;height:39px;display:grid;place-items:center;border-radius:11px;background:#edf2ff;color:var(--blue);font-size:1.1rem}.skill-head h3{font-size:1.1rem}.pills{display:flex;gap:7px;flex-wrap:wrap}.pills span,.project-tags span{padding:6px 9px;border:1px solid var(--line);border-radius:8px;font-size:.72rem;color:#5f6773;background:#fafbfc}
+    .projects{width:100%;background:#111318;color:#fff}.projects>.section-label,.projects .section-label{color:#91a7ff}.projects .section-title-row p{color:#aeb5c0}.project-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}.project{position:relative;overflow:hidden;min-height:300px;background:#181b21;border:1px solid #2a2f38;border-radius:22px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}.project:hover{border-color:#4b5567;transform:translateY(-4px)}.project.featured{grid-column:span 2;min-height:330px;background:linear-gradient(120deg,#181b21,#202b48)}.project-number{font:700 .72rem "Space Grotesk";color:#737d8d}.project-content{max-width:650px}.project-meta{font-size:.67rem;font-weight:800;letter-spacing:.12em;color:#93a7ff;margin-bottom:9px}.project h3{font-size:1.7rem;margin-bottom:9px}.project p{color:#aeb5c0;font-size:.87rem;max-width:650px}.project-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:17px}.project-tags span{border-color:#343b47;background:#20252d;color:#c5ccd6}.project-art{position:absolute;right:32px;top:32px;font-size:6rem;color:#ffffff08}
+    .contact-box{background:linear-gradient(130deg,#eaf0ff,#f3edff);border:1px solid #dfe5f0;border-radius:28px;padding:55px;display:flex;justify-content:space-between;align-items:end;gap:30px}.contact-box h2{font-size:clamp(2.5rem,5vw,4rem);line-height:1.02;margin:10px 0}.contact-box h2 span{color:var(--purple)}.contact-box p{color:var(--muted)}footer{width:min(1160px,92%);margin:auto;border-top:1px solid var(--line);padding:25px 0;display:flex;justify-content:space-between;color:#858d99;font-size:.75rem}
+    @media(max-width:850px){nav{display:none;position:absolute;top:76px;left:0;right:0;padding:18px;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:15px}nav.show{display:flex}.menu{display:block}.resume-mini{margin-left:auto;margin-right:12px}.hero{grid-template-columns:1fr;padding-top:120px}.hero-visual{height:510px}.photo-frame{height:440px}.card-top{left:3%}.card-bottom{right:2%}.section-title-row{grid-template-columns:1fr;gap:15px}.skill-grid,.project-list{grid-template-columns:1fr}.project.featured{grid-column:span 1}.about-grid{grid-template-columns:1fr}.about-card.large{grid-row:auto;min-height:300px}.number{margin-bottom:45px}.contact-box{display:block;padding:38px}.contact-actions{margin-top:25px}}
+    @media(max-width:540px){h1{font-size:3.2rem}.hero{width:90%}.hero-visual{height:430px}.photo-frame{height:390px;width:85%}.floating-card{padding:9px}.floating-card span{display:none}.card-top{top:35px}.card-bottom{bottom:30px}.strip{gap:12px;overflow:hidden;white-space:nowrap}.strip div:nth-of-type(n+4),.strip i:nth-of-type(n+4){display:none}.section{padding:80px 0}.contact-box{padding:28px}footer{display:block}footer div+div{margin-top:7px}}
+  </style>
 </body>
+
 </html>
